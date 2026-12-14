@@ -1,11 +1,11 @@
 # subaru323
 
-I enjoy building hardware and software prototypes with Python, C++, and microcontrollers. I want to create interactive robots and smart devices that combine sensors with AI.
+I like make robot and program. I want to make a robot that can talk with people.
 
 ## What I learned at Northwind
 
-- How to write clear bug reports, documentation, and pull requests using Git and GitHub.
+- I learned how to use GitHub and make pull request.
 
 ## What I want to learn next
 
-- How to build and deploy larger collaborative software projects with automated testing.
+- I want to learn more Python and make my own app.
